@@ -48,11 +48,11 @@ BUTTON GALLERY --(Logout, pushReplacement)--> LOGIN
 
 | Login | Button Gallery | Profile |
 |---|---|---|
-| ![Login](c:\Users\ASUS\OneDrive\Pictures\Screenshots\Screenshot 2026-10-06 201657.png) | ![Gallery](c:\Users\ASUS\OneDrive\Pictures\Screenshots\Screenshot 2026-10-06 202427.png) | ![Profile](c:\Users\ASUS\OneDrive\Pictures\Screenshots\Screenshot 2026-10-06 203436.png) |
+| ![Login](login.png) | ![Gallery](gallery.png) | ![Profile](profile.png) |
 
 | Details | Settings | Add |
 |---|---|---|
-| ![Details](c:\Users\ASUS\OneDrive\Pictures\Screenshots\Screenshot 2026-10-06 202448.png) | ![Settings](c:\Users\ASUS\OneDrive\Pictures\Screenshots\Screenshot 2026-10-06 202506.png) | ![Add](c:\Users\ASUS\OneDrive\Pictures\Screenshots\Screenshot 2026-10-06 202610.png) |
+| ![Details](details.png) | ![Settings](settings.png) | ![Add](add.png) |
 
 ## How to Run
 
