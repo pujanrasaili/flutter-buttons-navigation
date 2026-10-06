@@ -48,11 +48,12 @@ BUTTON GALLERY --(Logout, pushReplacement)--> LOGIN
 
 | Login | Button Gallery | Profile |
 |---|---|---|
-| ![Login](login.png) | ![Gallery](gallery.png) | ![Profile](profile.png) |
+| ![Login](screenshots/login.png) | ![Gallery](screenshots/gallery.png) | ![Profile](screenshots/profile.png) |
 
 | Details | Settings | Add |
 |---|---|---|
-| ![Details](details.png) | ![Settings](settings.png) | ![Add](add.png) |
+| ![Details](screenshots/details.png) | ![Settings](screenshots/settings.png) | ![Add](screenshots/add.png) |
+
 
 ## How to Run
 
